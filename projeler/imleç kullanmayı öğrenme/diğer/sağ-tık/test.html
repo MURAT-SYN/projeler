@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <link rel="stylesheet" href="../stil.css">
+</head>
+
+<body>
+    <h1>Test</h1>
+    <p>Şu dosyayı 15 sn. içinde açmaya çalış.</p>
+    <br><br>
+    <div class="dosya">
+        <span>
+            <a class="nocss" href="d.html">
+                Deneme.html
+            </a>
+        </span>
+        <span>
+            20KB
+        </span>
+        <span>
+            Murat HTML Document
+        </span>
+    </div>
+    <div id="sayac">
+        <span>15</span>
+    </div>
+
+
+
+    <script>
+        (() => {
+    const dosya = document.querySelector('a.nocss[href="d.html"]');
+    const sayac = document.querySelector("#sayac span");
+
+    if (!dosya || !sayac) return;
+
+    let kalan = 15;
+    let tiklama = false;
+    let tamamlandi = false;
+
+    sayac.textContent = kalan;
+
+    dosya.addEventListener("click", function(e) {
+        e.preventDefault();
+    }, true);
+
+    dosya.addEventListener("dblclick", function(e) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+
+        if (tamamlandi) return;
+        tamamlandi = true;
+        window.location.assign("d.html");
+    }, true);
+
+    const zamanlayici = setInterval(() => {
+        if (tamamlandi) {
+            clearInterval(zamanlayici);
+            return;
+        }
+
+        kalan--;
+        sayac.textContent = kalan;
+
+        if (kalan <= 0) {
+            clearInterval(zamanlayici);
+            tamamlandi = true;
+            window.location.assign("y.html");
+        }
+    }, 1000);
+})();
+    </script>
+</body>
+
+</html>

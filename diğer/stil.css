@@ -1,0 +1,29 @@
+*{
+    font-family: sans-serif;
+}
+
+a{
+    text-decoration: none;
+    background-color: rgb(73, 184, 43);
+    padding: 30px;
+    color: black;
+    border-radius: 50px;
+    transition: all .5s ease-in-out;
+}
+
+a:hover{
+    background-color: aqua;
+}
+
+body{
+    background: #4daa41;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column;
+}

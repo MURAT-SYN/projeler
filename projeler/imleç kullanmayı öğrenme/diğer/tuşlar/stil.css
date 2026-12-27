@@ -1,0 +1,74 @@
+* {
+    font-family: sans-serif;
+}
+
+body {
+    background: #c47575;
+}
+
+a {
+    text-decoration: none;
+    background-color: rgb(73, 184, 43);
+    padding: 30px;
+    color: black;
+    border-radius: 50px;
+    transition: all .5s ease-in-out;
+}
+
+a:hover {
+    background-color: aqua;
+}
+
+.bir {
+    top: 380px;
+    position: relative;
+    left: 140px;
+}
+
+.iki {
+    top: 50px;
+    left: 200px;
+    position: relative;
+}
+
+.üç {
+    top: 300px;
+    left: 40px;
+    position: relative;
+}
+
+.dört {
+    position: relative;
+    top: 32px;
+    left: 300px;
+}
+
+.aşaği {
+    top: 30px;
+    position: relative;
+}
+
+.beş-html {
+    height: 100%;
+}
+
+body.beş-body, body.altı-body {
+    width: 500px;
+    min-width: 2500px;
+}
+
+.beş{
+    position: relative;
+    top: 30px;
+    left: 1600px;
+}
+
+.altı-body{
+    height: 2600px;
+}
+
+.altı{
+    position: relative;
+    top: 1900px;
+    left: 1400px;
+}

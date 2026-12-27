@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soru</title>
+    <link rel="stylesheet" href="../stil.css">
+</head>
+
+<body>
+    <div>
+        <h3>Soru</h3>
+        <p>border-radius kodu ne işe yarar?</p>
+
+        <a href="#" onclick="cevapla(false); return false;">Renk verir</a>
+        <a href="#" onclick="cevapla(true); return false;">Kenarları yumuşatır</a>
+        <a href="#" onclick="cevapla(false); return false;">Boyutlandırır</a>
+    </div>
+
+    <script>
+        //true
+        function cevapla(dogruMu) {
+            let dogru = Number(localStorage.getItem("dogru")) || 0;
+            let yanlis = Number(localStorage.getItem("yanlis")) || 0;
+
+            if (dogruMu) {
+                dogru++;
+                localStorage.setItem("dogru", dogru);
+            } else {
+                yanlis++;
+                localStorage.setItem("yanlis", yanlis);
+            }
+
+            // Sonraki soru
+            location.href = "../isletim-systemleri7adet/1.html";
+        }
+    </script>
+</body>
+
+</html>

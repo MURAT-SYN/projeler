@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soru</title>
+    <link rel="stylesheet" href="../stil.css">
+</head>
+
+<body>
+    <section>
+    <div>
+        <h3>Soru</h3>
+        <p>Hangisi yanlış kullanılmıştır?</p>
+
+        <a href="#" onclick="cevapla(false); return false;">A ŞIKKI</a>
+        <a href="#" onclick="cevapla(false); return false;">B ŞIKKI</a>
+        <a href="#" onclick="cevapla(true); return false;">C ŞIKKI</a>
+    </div>
+
+    <br><br>
+
+    <div class="secenek">
+        <a target="_blank" href="soru10/a.txt">A ŞIKKINI GÖR</a>
+        <a target="_blank" href="soru10/b.txt">B ŞIKKINI GÖR</a>
+        <a target="_blank" href="soru10/c.txt">C ŞIKKINI GÖR</a>
+    </div>
+    </section>
+
+        <script>
+            //true
+            function cevapla(dogruMu) {
+                let dogru = Number(localStorage.getItem("dogru")) || 0;
+                let yanlis = Number(localStorage.getItem("yanlis")) || 0;
+
+                if (dogruMu) {
+                    dogru++;
+                    localStorage.setItem("dogru", dogru);
+                } else {
+                    yanlis++;
+                    localStorage.setItem("yanlis", yanlis);
+                }
+
+                // Sonraki soru
+                location.href = "../css-13adet/1.html";
+            }
+        </script>
+</body>
+
+</html>

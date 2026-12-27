@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soru</title>
+    <link rel="stylesheet" href="../stil.css">
+    <style>
+        .renk {
+            width: 15px;
+            height: 15px;
+            background: #800000;
+        }
+
+        p,
+        .renk {
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h3>Soru</h3>
+        <p>Bu renk hangisidir?
+        <div class="renk"></div>
+        </p>
+
+        <a href="#" onclick="cevapla(false); return false;">Kırmızı</a>
+        <a href="#" onclick="cevapla(true); return false;">Kahve rengi</a>
+        <a href="#" onclick="cevapla(false); return false;">Bordo</a>
+    </div>
+
+    <script>
+        function cevapla(dogruMu) {
+            let dogru = Number(localStorage.getItem("dogru")) || 0;
+            let yanlis = Number(localStorage.getItem("yanlis")) || 0;
+
+            if (dogruMu) {
+                dogru++;
+                localStorage.setItem("dogru", dogru);
+            } else {
+                yanlis++;
+                localStorage.setItem("yanlis", yanlis);
+            }
+
+            // Sonraki soru
+            location.href = "4.html";
+        }
+    </script>
+</body>
+
+</html>

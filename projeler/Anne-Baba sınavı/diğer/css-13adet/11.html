@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soru</title>
+    <link rel="stylesheet" href="../stil.css">
+    <style>
+        .code {
+            background-color: rgb(142, 154, 165);
+            display: block;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h3>Soru</h3>
+
+        <p class="code">
+            *{
+            <br>
+            margin: 0;
+            <br>
+            padding: 0;
+            <br>
+            box-sizing: border-box;
+            <br>
+            }
+        </p>
+
+        <p>
+            Bu kod ne işe yarar?
+        </p>
+
+        <a href="#" onclick="cevapla(true); return false;">Boşlukları sıfırlar</a>
+        <br><br>
+        <a href="#" onclick="cevapla(false); return false;">Kodu güzelleştirir</a>
+        <br><br>
+        <a href="#" onclick="cevapla(false); return false;">Kodun boşluklarını arttırır</a>
+    </div>
+
+    <script>
+        //true
+        function cevapla(dogruMu) {
+            let dogru = Number(localStorage.getItem("dogru")) || 0;
+            let yanlis = Number(localStorage.getItem("yanlis")) || 0;
+
+            if (dogruMu) {
+                dogru++;
+                localStorage.setItem("dogru", dogru);
+            } else {
+                yanlis++;
+                localStorage.setItem("yanlis", yanlis);
+            }
+
+            // Sonraki soru
+            location.href = "12.html";
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+<main>
+    <section>
+        Bölüm 1
+    </section>
+    <section>
+        Bölüm 2
+    </section>
+</main>

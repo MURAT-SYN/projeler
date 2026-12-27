@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINAV</title>
+    <link rel="stylesheet" href="diğer/stil.css">
+</head>
+
+<body>
+    <div>
+        <h1>Sınav</h1>
+        <p>Bu sınavda;</p>
+        <ul>
+            <li>Bir adet harfler ile ilgili soru bulunur.</li>
+            <li>Bir adet sayılar ile ilgili soru bulunur.</li>
+            <li>Üç adet renkler ile ilgili soru bulunur.</li>
+            <li>On beş adet HTML temeli ile ilgili soru bulunur.</li>
+            <li>On adet HTML 5 ile ilgili soru bulunur.</li>
+            <li>On üç adet Css ile ilgili soru bulunur.</li>
+            <li>Yedi adet İşletim sistemleri ile ilgili soru bulunur.</li>
+            <li>TOPLAMDA <b>50</b> ADET SORU BULUNUR.</li>
+        </ul>
+        <a href="diğer/kurallar.html">Sınava başla</a>
+    </div>
+
+    <script>
+        document.addEventListener("keydown", function (e) {
+            if (e.key.toLowerCase() === "g") {
+                window.location.href = "diğer/cevaplar.html";
+            }
+        });
+    </script>
+</body>
+
+</html>

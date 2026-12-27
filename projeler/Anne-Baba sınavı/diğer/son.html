@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonuç</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+
+<body>
+
+    <div>
+        <h1>Test Tamamlandı</h1>
+
+
+        <p>✅ Doğru Sayısı: <span id="dogru"></span></p>
+
+        <p>❌ Yanlış Sayısı: <span id="yanlis"></span></p>
+    </div>
+
+    <script>
+
+        const dogru = Number(localStorage.getItem("dogru")) || 0;
+        const yanlis = Number(localStorage.getItem("yanlis")) || 0;
+
+        document.getElementById("dogru").textContent = dogru;
+        document.getElementById("yanlis").textContent = yanlis;
+
+        // Yeni test başlatılınca sıfırla
+        localStorage.removeItem("dogru");
+        localStorage.removeItem("yanlis");
+
+    </script>
+
+</body>
+
+</html>

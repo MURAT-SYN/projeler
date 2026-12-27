@@ -1,0 +1,22 @@
+<nav>
+    <a href="anasayfa.html">Anasayfa</a>
+    <a href="hakkımızda.html"></a>
+    <a href="iletişim.html"></a>
+</nav>
+
+<main>
+    <h2>Benim Sayfam</h2>
+    <section>
+        Bölüm 1
+    </section>
+    <section>
+        Bölüm 2
+    </section>
+    <section>
+        Bölüm 3
+    </section>
+</main>
+
+<footer>
+    <p> © 2026 Tüm Hakları Saklıdır.</p>
+</footer>

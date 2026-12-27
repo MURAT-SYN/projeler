@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soru</title>
+    <link rel="stylesheet" href="../stil.css">
+</head>
+
+<body>
+    <div>
+        <h3>Soru</h3>
+        <p>Sayfadaki kodları tarayıcıda görebildiğimiz, düzenleyebildiğimiz alan hangisidir?</p>
+
+        <a href="#" onclick="cevapla(false); return false;">Kodu gör ve düzenle</a>
+        <a href="#" onclick="cevapla(false); return false;">Sayfa kaynağını görüntüle</a>
+        <a href="#" onclick="cevapla(true); return false;">İncele</a>
+    </div>
+
+    <script>
+        //true
+        function cevapla(dogruMu) {
+            let dogru = Number(localStorage.getItem("dogru")) || 0;
+            let yanlis = Number(localStorage.getItem("yanlis")) || 0;
+
+            if (dogruMu) {
+                dogru++;
+                localStorage.setItem("dogru", dogru);
+            } else {
+                yanlis++;
+                localStorage.setItem("yanlis", yanlis);
+            }
+
+            // Sonraki soru
+            location.href = "9.html";
+        }
+    </script>
+</body>
+
+</html>
